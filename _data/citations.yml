@@ -1,12 +1,12 @@
 metadata:
-  last_updated: '2026-11-20'
+  last_updated: '2026-12-11'
 papers:
   VW1WIn0AAAAJ:2osOgNQ5qMEC:
-    citations: 8
+    citations: 9
     title: Probing cosmology via the clustering of critical points
     year: '2024'
   VW1WIn0AAAAJ:9yKSN-GCB0IC:
-    citations: 16
+    citations: 17
     title: Probing vector chirality in the early Universe
     year: '2025'
   VW1WIn0AAAAJ:IjCSPb-OGe4C:
@@ -18,11 +18,15 @@ papers:
     title: Breaking the cosmic degeneracy between modified gravity and massive neutrinos with the cosmic web
     year: '2014'
   VW1WIn0AAAAJ:UeHWp8X0CEIC:
-    citations: 6
+    citations: 7
     title: 'Cluster-counterpart Voids: Void Identification from Galaxy Density Field'
     year: '2023'
+  VW1WIn0AAAAJ:UebtZRa9Y70C:
+    citations: 0
+    title: Optimization of Spring Layout for Minimizing Twist of Sheet Metal Pins in Progressive Shearing
+    year: '2014'
   VW1WIn0AAAAJ:W7OEmFMy1HYC:
-    citations: 5
+    citations: 6
     title: Improving cosmological constraints via galaxy intrinsic alignment in full-shape analysis
     year: '2025'
   VW1WIn0AAAAJ:Y0pCki6q_DkC:
@@ -34,7 +38,7 @@ papers:
     title: Dark Sector Coupling Bends the Superclusters
     year: '2013'
   VW1WIn0AAAAJ:qjMakFHDy7sC:
-    citations: 28
+    citations: 29
     title: "Forecasts for WEAVE-QSO: 3D clustering and connectivity of critical points with Lyman-\u03B1 tomography"
     year: '2022'
   VW1WIn0AAAAJ:roLk4NBRz8UC:
