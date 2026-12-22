@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Two undergraduate research assistants will join our group in January 2027.
+Two undergraduate research assistants joining our group in January 2027
