@@ -411,7 +411,10 @@ ninja.data = [{
           description: "",
           section: "News",handler: () => {
               window.location.href = "/news/announcement_3/";
-            },},{id: "projects-project-1",
+            },},{id: "news-two-undergraduate-research-assistants-will-join-our-group-in-january-2027",
+          title: 'Two undergraduate research assistants will join our group in January 2027.',
+          description: "",
+          section: "News",},{id: "projects-project-1",
           title: 'project 1',
           description: "with background image",
           section: "Projects",handler: () => {
